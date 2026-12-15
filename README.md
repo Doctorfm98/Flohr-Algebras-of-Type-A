@@ -1,0 +1,1 @@
+# Flohr-in-Algebras-Type-A
